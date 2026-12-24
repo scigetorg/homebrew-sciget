@@ -1,8 +1,8 @@
 cask "scigetapp" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.2.0"
-  sha256 arm: "071751b4be95513f9f19e187a6599a6ca0affc0a2588198a83ce2dba9771e472", intel: "f9a8c5a97ca38aea9315c4628d149c1000b342a0c6a43f56362037fcd8ed0b2a"
+  version "2.2.3"
+  sha256 arm: "52af2f00adefe6f4932ce343c26c8b82633161754c7d62a857c4fbba3b10acea", intel: "fed1f2efc5242a94d2e19a6274cd54ca66cbd5605ef789492c26e2bc3d69d30d"
 
   url "https://github.com/scigetorg/neurodesk-app/releases/download/v#{version}/ScigetApp-Setup-macOS-#{arch}.dmg"
   name "Sciget App"
