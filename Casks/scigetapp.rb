@@ -10,6 +10,7 @@ cask "scigetapp" do
   homepage "https://sciget.org/"
 
   depends_on macos: :monterey
+  auto_updates true
 
   app "ScigetApp.app"
 
