@@ -10,7 +10,7 @@ cask "neurodeskapp" do
   desc "Desktop application for neuroscience computing"
   homepage "https://neurodesk.org/"
 
-  depends_on macos: :catalina
+  depends_on :macos
 
   app "NeurodeskApp.app"
 
