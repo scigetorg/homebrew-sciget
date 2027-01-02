@@ -43,9 +43,9 @@ jobs:
           tap_dir="$(brew --repository)/Library/Taps/scigetorg"
           mkdir -p "$tap_dir"
           ln -sfn "$GITHUB_WORKSPACE" "$tap_dir/homebrew-sciget"
+          brew trust scigetorg/sciget
 
-      - name: Run brew trust scigetorg/sciget || true
-          brew style
+      - name: Run brew style
         run: brew style scigetorg/sciget
 
       - name: Run brew audit
